@@ -146,9 +146,13 @@ Then run `docker compose up -d`. The image is rebuilt on every push to `main`.
 
 Python 3.10+ · FastMCP · httpx · Starlette / Uvicorn · Docker
 
+## Credits
+
+Originally created by Matthew Aberham, continued independently by Ruwen Hohnholz since 2026. See [NOTICE](NOTICE) for details.
+
 ## License
 
-[MIT](LICENSE). Based on ical-mcp by Matthew Aberham.
+MIT, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ---
 
