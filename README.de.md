@@ -146,9 +146,13 @@ Danach `docker compose up -d`. Das Image wird bei jedem Push auf `main` neu geba
 
 Python 3.10+ · FastMCP · httpx · Starlette / Uvicorn · Docker
 
+## Herkunft
+
+Ursprünglich von Matthew Aberham entwickelt, seit 2026 unabhängig weitergeführt von Ruwen Hohnholz. Einzelheiten stehen in [NOTICE](NOTICE).
+
 ## Lizenz
 
-[MIT](LICENSE). Basiert auf ical-mcp von Matthew Aberham.
+MIT, siehe [LICENSE](LICENSE) und [NOTICE](NOTICE).
 
 ---
 

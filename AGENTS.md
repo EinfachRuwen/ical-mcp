@@ -20,7 +20,7 @@ uv run ical-mcp --transport http --port 8093             # HTTP (shared)
 - `src/ical_mcp/models.py` — Calendar and Event dataclasses
 - `src/ical_mcp/config.py` — Env var configuration with provider auto-detection and per-calendar write protection
 - `src/ical_mcp/errors.py` — Semantic error types
-- `docs/mac-studio-deploy.md` — Deployment handoff for Mac Studio (HTTP mode, LaunchDaemon)
+- `docs/deploy-macos-launchd.md` — Deployment on macOS with launchd (HTTP mode, LaunchDaemon)
 
 ## Key design decisions
 

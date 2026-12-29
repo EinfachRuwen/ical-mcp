@@ -8,8 +8,13 @@ version = "0.1.0"
 description = "MCP server for Apple Calendar and CalDAV providers"
 readme = "README.md"
 license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
-authors = [{ name = "Matthew Aberham", email = "matthew.aberham@gmail.com" }]
+authors = [
+    { name = "Matthew Aberham", email = "matthew.aberham@gmail.com" },
+    { name = "Ruwen Hohnholz" },
+]
+maintainers = [{ name = "Ruwen Hohnholz" }]
 keywords = ["mcp", "ical", "caldav", "apple-calendar", "icloud"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -30,9 +35,9 @@ dependencies = [
 ical-mcp = "ical_mcp:main"
 
 [project.urls]
-Homepage = "https://github.com/maberham/ical-mcp"
-Repository = "https://github.com/maberham/ical-mcp"
-Issues = "https://github.com/maberham/ical-mcp/issues"
+Homepage = "https://github.com/EinfachRuwen/ical-mcp"
+Repository = "https://github.com/EinfachRuwen/ical-mcp"
+Issues = "https://github.com/EinfachRuwen/ical-mcp/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ical_mcp"]
